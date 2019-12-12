@@ -18,6 +18,16 @@
 ```
 
 ## Routine Headers:
+```
+  /**
+   * Two pairs are equal if the content in the pair are equivalent order does 
+   * not matter.
+   * @param o object of comparison.
+   * @return true if pairs have the same content.
+   */
+  @Override
+  public boolean equals( Object o )
+```
 
 ## Indentation:
 

@@ -36,7 +36,7 @@ public boolean equals( Object o ) {
 ## Indentation:
 Two space indentation. (NOT tabs)
 
-## Inline commenting
+## Inline comments
 Use the following format:
 
 ```java

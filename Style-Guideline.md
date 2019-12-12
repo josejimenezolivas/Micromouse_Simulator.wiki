@@ -49,7 +49,7 @@ if( condition ) {
 ## Parenthesis clauses:
 For consistency make sure to leave whitespace on conditional clauses in between the parenthesis. Example:
 
-```
+```java
 if( condition ) {
   ...
 }  

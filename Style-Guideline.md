@@ -26,7 +26,9 @@
    * @return true if pairs have the same content.
    */
   @Override
-  public boolean equals( Object o )
+  public boolean equals( Object o ) {
+    ...
+  }
 ```
 
 ## Indentation:

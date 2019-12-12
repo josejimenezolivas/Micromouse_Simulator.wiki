@@ -66,7 +66,7 @@ The recommended max of characters on a line is 80.
     }
 
     if( a_set.rank > b_set.rank ) {
-      /* a rank is greater than rank of b */
+      /* a_set is a larger tree than b_set - merge by morphing b_set to a_set */
       b_set.parent = a_set;
     }
     else {

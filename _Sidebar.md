@@ -1,1 +1,1 @@
-* [Home](http://google.com)
+* [Home](https://github.com/jimenezjose/Micromouse_Simulator/wiki)

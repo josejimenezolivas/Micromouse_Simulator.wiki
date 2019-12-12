@@ -34,49 +34,32 @@ Routine Headers will be in parallel with the [Javadocs](https://www.oracle.com/t
 ```
 
 ## Indentation:
-
 Two space indentation. Four spaces to indicate a line continuation of the previous line.
 
 Two space indentation:
 ```java
+  
+```
+
+## Inline commenting
+Use the following format:
+
+```java
+    if( condition ) {
+      /* <comment> */
+      return;
+    }
 ```
 
 ## Parenthesis clauses:
+For consistency make sure to leave whitespace on conditional clauses in between the parenthesis. Example:
+
+```
+    if( condition ) {
+      ...
+    }  
+```
 
 ## Max Width of File:
 
-The recommended max of characters on a line is 80.
-
-## Example Routine:
-```java
-/**
-   * Combines two vertices in the disjoint set into one set via union by rank.
-   * @param vertex_A Node in the maze.
-   * @param vertex_B Node in the maze.
-   * @return Nothing.
-   */
-  private void union( MazeNode vertex_A, MazeNode vertex_B ) {
-    /* disjoint set representatives */
-    MazeNode a_set = find( vertex_A );
-    MazeNode b_set = find( vertex_B );
-
-    if( a_set == b_set ) {
-      /* no union needed - same set */
-      return;
-    }
-
-    if( a_set.rank > b_set.rank ) {
-      /* a_set is a larger tree than b_set - merge by morphing b_set to a_set */
-      b_set.parent = a_set;
-    }
-    else {
-      /* a_set is a smaller tree than b_set */
-      a_set.parent = b_set;
-
-      if( a_set.rank == b_set.rank ) {
-        /* union of trees of equal height */
-	b_set.rank = a_set.rank + 1;
-      }
-    }
-  }
-```
+The maximum number of characters on a line is 80.

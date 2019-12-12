@@ -1,1 +1,1 @@
-* (Home)[]
+* [Home](http://google.com)

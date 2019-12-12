@@ -15,7 +15,7 @@
  * File Name:   <Name>
  * Description: <Short Description>
  */
-```c++
+```
 
 ## Routine Headers:
 

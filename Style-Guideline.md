@@ -36,7 +36,7 @@ public boolean equals( Object o ) {
 ## Indentation:
 Two space indentation. (NOT tabs)
 
-## Inline comments
+## Inline Comments
 Use the following format:
 
 ```java
@@ -46,7 +46,7 @@ if( condition ) {
 }
 ```
 
-## Parenthesis clauses:
+## Parenthesis Clauses:
 For consistency make sure to leave whitespace on conditional clauses in between the parenthesis. Example:
 
 ```java

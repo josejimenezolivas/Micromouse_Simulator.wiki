@@ -1,6 +1,6 @@
 ## File Headers:
 
-'''
+```
 /**
  *
  * Jose Jimenez
@@ -15,7 +15,7 @@
  * File Name:   <Name>
  * Description: <Short Description>
  */
-'''c++
+```c++
 
 ## Routine Headers:
 

@@ -55,6 +55,6 @@ if( condition ) {
 }  
 ```
 
-## Max Width of File:
+## Max Characters per Line:
 
 The maximum number of characters on a line is 80.

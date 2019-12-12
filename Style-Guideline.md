@@ -42,7 +42,7 @@ Use the following format:
 ```java
 if( condition ) {
   /* <comment> */
-  return;
+  ...
 }
 ```
 

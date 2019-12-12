@@ -21,43 +21,38 @@
 Routine Headers will be in parallel with the [Javadocs](https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#sourcefiles). Every header should have a short description of its role, a short description for all formal parameters, and what the function expects to return. An example is as follows:
 
 ```java
-  /**
-   * Two pairs are equal if the content in the pair are equivalent order does 
-   * not matter.
-   * @param o object of comparison.
-   * @return true if pairs have the same content.
-   */
-  @Override
-  public boolean equals( Object o ) {
-    ...
-  }
+/**
+ * Two pairs are equal if the content in the pair are equivalent order does 
+ * not matter.
+ * @param o object of comparison.
+ * @return true if pairs have the same content.
+ */
+@Override
+public boolean equals( Object o ) {
+  ...
+}
 ```
 
 ## Indentation:
-Two space indentation. Four spaces to indicate a line continuation of the previous line.
-
-Two space indentation:
-```java
-  
-```
+Two space indentation. (NOT tabs)
 
 ## Inline commenting
 Use the following format:
 
 ```java
-    if( condition ) {
-      /* <comment> */
-      return;
-    }
+if( condition ) {
+  /* <comment> */
+  return;
+}
 ```
 
 ## Parenthesis clauses:
 For consistency make sure to leave whitespace on conditional clauses in between the parenthesis. Example:
 
 ```
-    if( condition ) {
-      ...
-    }  
+if( condition ) {
+  ...
+}  
 ```
 
 ## Max Width of File:

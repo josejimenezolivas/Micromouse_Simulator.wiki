@@ -1,6 +1,6 @@
 * [Home](https://github.com/jimenezjose/Micromouse_Simulator/wiki)
 * [Style Guideline](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Style-Guideline)
-* Micromouse Simulator:
+* Core Algorithms:
   - [Maze Generation](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)
   - [Flood Fill Algorithm](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Flood-Fill-Algorithm)
   - [Maze Serialization](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Serialization)

@@ -1,11 +1,11 @@
 # Micromouse Simulator
 
-**Current Version**: v1.0 ([Download Zip File Here](https://github.com/jimenezjose/Micromouse_Simulator/archive/v1.0.zip))
+#### **Current Version**: v1.0 ([Download Zip File Here](https://github.com/jimenezjose/Micromouse_Simulator/archive/v1.0.zip))
 
-### What is a Micromouse?
+##### What is a Micromouse?
     A Micromouse is an autonomous automotive robot that solves square dimensional mazes.
 
-### Purpose:
+##### Purpose:
     Robotic systems are prone to statistical errors, so by emulating a Micromouse 
     environment, we isolate the correctness of our algorithms.  
 

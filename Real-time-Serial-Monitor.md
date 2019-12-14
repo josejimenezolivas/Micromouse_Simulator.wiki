@@ -1,0 +1,1 @@
+Serial monitor of the data being received from the micromouse.

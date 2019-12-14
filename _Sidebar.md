@@ -3,3 +3,4 @@
 * [Maze Generation](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)
 * [Maze Serialization](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Serialization)
 * [Real-time Micromouse](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Real-time-Micromouse)
+* [Real-time Serial Monitor](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Real-time-Serial-Monitor)

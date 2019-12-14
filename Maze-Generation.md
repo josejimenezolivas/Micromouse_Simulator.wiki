@@ -1,1 +1,1 @@
-Maze Generation
+Randomly generated maze generation for spawning new micromouse environments. 

@@ -9,5 +9,3 @@ _________________________________________________________________________
     Robotic systems are prone to statistical errors, so by emulating a Micromouse 
     environment, we isolate the correctness of our algorithms and consquently
     decrease our time of development.  
-
-    

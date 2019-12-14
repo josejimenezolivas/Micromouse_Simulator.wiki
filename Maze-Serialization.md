@@ -1,1 +1,1 @@
-Maze Serialization
+Serialize the maze for persistent mouse environments.

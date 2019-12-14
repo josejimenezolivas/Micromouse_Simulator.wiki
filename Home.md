@@ -12,7 +12,7 @@ _________________________________________________________________________
 
 _________________________________________________________________________
 
-### Current Features under development:
+### Current Features Under Development:
 * Real-time micromouse simulation
   - event-based streaming from GUI instance to physical micromouse.
   - periscope insight of decisions made in physical micromouse displayed in GUI. 

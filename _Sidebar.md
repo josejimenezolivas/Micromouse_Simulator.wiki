@@ -10,5 +10,5 @@
 * Code Breakdown
   - [Mouse.java]()
   - [Maze.java]()
-  - [MazeNode.java]
+  - [MazeNode.java]()
   - [MazeGUI.java]()

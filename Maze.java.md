@@ -1,1 +1,1 @@
-Maze class description
+Maze.java

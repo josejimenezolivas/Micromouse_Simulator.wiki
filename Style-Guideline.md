@@ -54,6 +54,12 @@ if( condition ) {
   ...
 }  
 ```
+Nested parenthesis clauses do not have to follow this rule. Example: this is ok
+```java
+if( foo(a, b) ) {
+  ...
+}
+```
 
 ## Max Characters per Line:
 

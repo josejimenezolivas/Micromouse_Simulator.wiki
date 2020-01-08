@@ -57,4 +57,4 @@ if( condition ) {
 
 ## Max Characters per Line:
 
-The recommended maximum number of characters on a line is 80.
+The recommended maximum number of characters on a line is 81.

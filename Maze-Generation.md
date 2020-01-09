@@ -8,7 +8,10 @@ _______________________________
 ##### Definition
 To define our maze, let any arbitrary pair of cells have a path to each other. For now, let us define that the arbitrary pair of cells only have one unique path to each other. 
 
-The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an edge between adjacent nodes represent an open path.
+The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path.
+
+##### Algorithm Approach
+By the maze definition, every cell in the maze can be visited by running depth-first search (DFS) on any starting cell. 
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/Maze%20Generation%20Pseudo%20Code.png" width="40%">
 

@@ -6,3 +6,4 @@ If you are familiar with **Kruskal's Algorithm** in creating a minimum spanning 
 _______________________________
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/Maze%20Generation%20Pseudo%20Code.png" width="40%">
+

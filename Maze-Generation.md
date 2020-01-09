@@ -11,7 +11,7 @@ To define our maze, let any arbitrary pair of cells have a path to each other. F
 The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path.
 
 #### Algorithm Approach
-By the maze definition, every cell in the maze can be visited by running depth-first search ([DFS](https://youtu.be/zaBhtODEL0w)) on any starting cell. In other words, you can start at any cell in the maze and be guaranteed that you can walk to every other cell in the maze without having to jump over walls. In graph theory, a fully connected acyclic graph is a tree.
+By the maze definition, every cell in the maze can be visited by running depth-first search ([DFS](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/tutorial/)) on any starting cell. In other words, you can start at any cell in the maze and be guaranteed that you can walk to every other cell in the maze without having to jump over walls. In graph theory, a fully connected acyclic graph is a tree.
 
 A special graph topology that has this property is known as a [tree](https://www.javatpoint.com/graph-theory-tree-and-forest).  
 

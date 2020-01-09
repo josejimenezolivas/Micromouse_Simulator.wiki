@@ -5,7 +5,7 @@ Randomly generating a maze, used to spawn new micromouse environments.
 If you are familiar with **Kruskal's Algorithm** in creating a minimum spanning tree then this maze generation algorithm is a recap of Kruskal's Algorithm in a special use-case. Otherwise, if you are not familiar the following document does not assume so. Enjoy.
 _______________________________
 
-**Definition**
+##### Definition
 To define our maze, let any arbitrary pair of cells have a path to each other. For now, let us define that the arbitrary pair of cells only have one unique path to each other. 
 
 The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an edge between adjacent nodes represent an open path.

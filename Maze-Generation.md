@@ -15,7 +15,7 @@ By the maze definition, every cell in the maze can be visited by running depth-f
 
 The problem that started off as creating a random maze is now boiled down to creating a random tree from a set of nodes. The approach we did on creating a random tree is known as Kruskal's algorithm. The pseudocode is as follows:
 
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/Maze%20Generation%20Pseudocode%20.png" width="80%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/Maze%20Generation%20Pseudocode.png" width="80%">
 
 Example: **_G_** and **_G_ with no edges** respectively
 

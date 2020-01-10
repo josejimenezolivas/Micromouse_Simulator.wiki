@@ -19,10 +19,10 @@ The problem that started off as creating a random maze is now boiled down to cre
 
 Example: **_G_** and **_G_ with no edges** respectively
 
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/fully%20connected%20graph.png" width="40%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="40%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/fully%20connected%20graph.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="20%">
 
 
 
 #### Algorithm Visualization 
 ***_G_ with no edges*** and then making every cell into a set respectively:
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="40%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%201.png" width="40%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%201.png" width="20%">

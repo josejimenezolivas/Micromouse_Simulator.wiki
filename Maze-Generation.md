@@ -45,4 +45,5 @@ Example: **_G_** and **_G_ with no edges** respectively
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%2019.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%2020.png" width="20%">
 
 Author: Jose Jimenez-Olivas
+
 Date:   January 9, 2020

@@ -17,10 +17,8 @@ The problem that started off as creating a random maze is now boiled down to cre
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/Maze%20Generation%20Pseudo%20Code.png" width="40%">
 
-Example:
-          _G_              |     _G_ with no edges
-:-------------------------:|:-------------------------:
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/fully%20connected%20graph.png" width="40%">  |  <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/forest%20of%20nodes.png" width="40%">
+Example _G_ and _G_ with no edges respectively:
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/fully%20connected%20graph.png" width="40%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/forest%20of%20nodes.png" width="40%">
 
 
 

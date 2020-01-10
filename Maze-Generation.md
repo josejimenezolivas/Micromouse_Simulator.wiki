@@ -23,5 +23,6 @@ Example: **_G_** and **_G_ with no edges** respectively
 
 
 
-##### Algorithm Visualization
-
+##### Algorithm Visualization 
+***_G_ with no edges*** and then making every cell into a set respectively:
+<img src="" width="40%"> <img src="" width="40%">

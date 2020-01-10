@@ -30,6 +30,7 @@ Example: **_G_** and **_G_ with no edges** respectively
 ##### Visualization Concept
 1. Start off with a forest of nodes
 2. Make each node be its own set
+
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%201.png" width="20%"> 
 
 3. Pick a random edge: (_u_, _v_)

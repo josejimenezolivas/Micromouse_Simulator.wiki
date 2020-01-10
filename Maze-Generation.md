@@ -24,6 +24,9 @@ Example: **_G_** and **_G_ with no edges** respectively
 
 
 #### Algorithm Visualization 
+
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/mazegeneration.gif" width="20%">
+
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/forest%20of%20nodes.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%201.png" width="20%"> 
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%203.png" width="20%"><img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%204.png" width="20%">

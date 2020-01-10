@@ -35,7 +35,10 @@ Example: **_G_** and **_G_ with no edges** respectively
 
 3. Pick a random edge: (_u_, _v_)
 4. If _u_ and _v_ are not in the same set, legitimize the edge and union disjoint sets.
+
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%203.png" width="20%"><img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%204.png" width="20%">
+
+5. Repeat...
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%205.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%206.png" width="20%"> 
 

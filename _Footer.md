@@ -1,0 +1,1 @@
+Optimal path: Shortest path from starting cell to the ending cell.

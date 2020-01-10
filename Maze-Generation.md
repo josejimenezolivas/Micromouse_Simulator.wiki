@@ -38,7 +38,7 @@ Example: **_G_** and **_G_ with no edges** respectively
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%203.png" width="20%"><img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%204.png" width="20%">
 
-5. Repeat...
+5. Repeat the last two steps...
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%205.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%206.png" width="20%"> 
 

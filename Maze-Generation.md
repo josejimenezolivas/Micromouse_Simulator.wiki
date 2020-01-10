@@ -44,5 +44,8 @@ Example: **_G_** and **_G_ with no edges** respectively
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%2019.png" width="20%"> <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/wiki/MazeGeneration/maze%20gen%2020.png" width="20%">
 
+##### Realistic Micromouse Environment
+The problem with the approach above for a micromouse simulation is that there exists only one unique path from start cell to goal cell due to the tree structure of the maze. To mitigate this issue and add complexity to the maze and having multiple paths from start cell to goal cell is by introducing cycles to the maze. This can be done by simply adding an arbitrary amount of complimentary edges that are not present in the maze. 
+
 ###### Author: Jose Jimenez-Olivas
 ###### Date:   January 9, 2020

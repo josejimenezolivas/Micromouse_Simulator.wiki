@@ -6,12 +6,12 @@ If you are familiar with [**Kruskal's Algorithm**](https://www.geeksforgeeks.org
 _______________________________
 
 #### Definition
-To define our maze, let any arbitrary pair of cells have a path to each other. For now, let us define that the arbitrary pair of cells only have one unique path to each other (graph with no cycles: acyclic). 
+To define our maze, let any arbitrary pair of cells have a path to each other. For now, let us define that the arbitrary pair of cells only have one unique path to each other. 
 
-The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path.
+The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/master/images/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path. Also, note by our definition the graph has no cycles because "arbitrary pair of cells only have one unique path to each other".
 
 #### Algorithm Approach
-By the maze definition, every cell in the maze can be visited by running depth-first search ([DFS](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/tutorial/)) on any starting cell. In other words, you can start at any cell in the maze and be guaranteed that you can walk to every other cell in the maze without having to jump over walls. In graph theory, a fully connected acyclic graph is a [tree](https://www.javatpoint.com/graph-theory-tree-and-forest). 
+By the maze definition, every cell in the maze can be visited by running depth-first search ([DFS](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/tutorial/)) on any starting cell. In other words, you can start at any cell in the maze and be guaranteed that you can walk to every other cell in the maze without having to jump over walls. In graph theory, this is a [tree](https://www.javatpoint.com/graph-theory-tree-and-forest). 
 
 The problem that started off as creating a random maze is now boiled down to creating a random tree from a set of nodes. The approach we did on creating a random tree is known as Kruskal's algorithm. The pseudocode is as follows:
 

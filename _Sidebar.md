@@ -12,3 +12,5 @@
   - [Maze.java](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze.java)
   - [MazeNode.java](https://github.com/jimenezjose/Micromouse_Simulator/wiki/MazeNode.java)
   - [MazeGUI.java](https://github.com/jimenezjose/Micromouse_Simulator/wiki/MazeGUI.java)
+* Hardware Design
+  - [PCB Design](https://github.com/jimenezjose/Micromouse_Simulator/wiki/PCB-Design)

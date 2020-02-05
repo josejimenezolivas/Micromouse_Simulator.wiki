@@ -6,4 +6,4 @@ Bind a bi-directional serial line with the micromouse to track its process solvi
 [Micromouse: (row, column)] - MOVE DOWN \
 [Micromouse: (row, column)] - MOVE LEFT \
 [Micromouse: (row, column)] - MOVE RIGHT \
-[Micromouse: (row, column)] - 01 \
+[Micromouse: (row, column)] - 01 

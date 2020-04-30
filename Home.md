@@ -9,8 +9,6 @@ _________________________________________________________________________
     Robotic systems are prone to statistical errors, so by emulating a Micromouse 
     environment, we isolate the correctness of our algorithms and consequently
     decrease our time of development.  
-
-Begin [here](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)
 _________________________________________________________________________
 
 ### Current Features Under Development:

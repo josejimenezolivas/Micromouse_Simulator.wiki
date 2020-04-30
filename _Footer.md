@@ -1,0 +1,1 @@
+Begin [here](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)

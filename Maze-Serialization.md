@@ -1,1 +1,0 @@
-Serialize the maze for persistent mouse environments.

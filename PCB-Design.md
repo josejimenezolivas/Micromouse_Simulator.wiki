@@ -15,3 +15,5 @@ Digital signals (e.g. the clock) can interfere with analog signals and lead to u
 
 # Micromouse PCB Design
 The Micromouse will use a 4-layer design, with layers (in order from top to bottom) signal, GND, VCC, and signal. 
+
+###### Author: Brandon Cramer

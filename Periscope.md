@@ -1,6 +1,6 @@
 This is the future of micromouse development.
 
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/eye.png" width="80%">
+<img src="" width="80%">
 
 The periscope feature allows the user to see exactly what is going on inside your micromouse. 
 _______________________________

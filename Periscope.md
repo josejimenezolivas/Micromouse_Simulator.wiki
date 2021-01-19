@@ -16,7 +16,7 @@ I list two periscope protocols. The first is a simple text-based protocol, and t
 
 ##### text-based:
 '''
-Periscope: (3x3)(3,0)(up)
+Periscope: (3x3)(3,0)(north)(up)
 '''
 ##### byte-based:
 '''

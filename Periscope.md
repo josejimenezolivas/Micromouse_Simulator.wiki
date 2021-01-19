@@ -15,6 +15,8 @@ _______________________________
     in a virtual environment. Along with animating the data, the user can enter a command in a text box to 
     send to the micromouse and then view the response in a terminal-style serial monitor.
 
+#### Architecture
+
 #### Periscope Protocol
     I list two periscope protocols. The first is a simple text-based protocol, and the second is a more
     sophisticated byte-based protocol. Neither is better than the other but both come with their strength 

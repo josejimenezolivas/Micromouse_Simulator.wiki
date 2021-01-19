@@ -6,8 +6,9 @@ The periscope feature allows the user to see exactly what is going on inside you
 _______________________________
 
 #### Problem
-    The current issue with the development of the micromouse is in debugging the maze-solving algorithm in the hardware. Aside from being 
-     time-consuming, it is confusing to diagnose an issue from a conglomerate stream of repetitive output or LED status lights. 
+    The current issue with the development of the micromouse is in debugging the maze-solving algorithm 
+    in the hardware. Aside from being 
+    time-consuming, it is confusing to diagnose an issue from a conglomerate stream of repetitive output or LED status lights. 
 
 #### Solution
      Streamline a protocol between the simulator and the micromouse to effectively animate the stream of data in a virtual environment. Along

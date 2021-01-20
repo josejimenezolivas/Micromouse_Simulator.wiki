@@ -23,7 +23,7 @@ _______________________________
     and weakness.  
 
 ##### text-based:
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope-Protocol%20Packet%20Anatomy.png" width="50%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Protocol%20(Text%20Based).png" width="50%">
 
 Periscope: (3x3)(3,0)(north)(up)
 

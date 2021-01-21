@@ -31,8 +31,7 @@ send("Periscope: (16x16)(15,0)(north)(up)");
 Periscope: (3x3)(3,0)(north)(up)
 
 ##### byte-based:
-
-[ preamble | maze_width | maze_height | mouse_location | maze_wall_encoding | maze_cell_distance_encoding | end_of_transmission ]
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Byte-Based%20Protocol.png" width="50%">
 
 
 #### Example

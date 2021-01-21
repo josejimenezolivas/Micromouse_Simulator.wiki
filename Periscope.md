@@ -19,8 +19,8 @@ _______________________________
 
 #### Periscope Protocol
     I list two periscope protocols. The first is a simple text-based protocol, and the second is a more
-    sophisticated byte-based protocol. Neither is better than the other but both come with their strength 
-    and weakness.  
+    sophisticated byte-based protocol. Neither is better than the other but both come with their advantages 
+    and disadvantages.  
 
 ##### text-based:
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20%20Text-Based%20Protocol.png" width="50%">

@@ -16,6 +16,7 @@ _______________________________
     send to the micromouse and then view the response in a terminal-style serial monitor.
 
 #### Architecture
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Architecture.png" width="50%">
 
 #### Periscope Protocol
     I list two periscope protocols. The first is a simple text-based protocol, and the second is a more

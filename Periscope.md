@@ -27,7 +27,7 @@ _______________________________
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20%20Text-Based%20Protocol.png" width="50%">
 
 ```c
-send("Periscope: (16x16)(15,0)(north)(right)");
+send("Periscope: (16x16)(15,0)(north)(up)");
 ```
 
 ##### Protocol (byte-based):

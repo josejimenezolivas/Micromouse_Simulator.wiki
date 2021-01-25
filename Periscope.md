@@ -18,14 +18,14 @@ _______________________________
 #### Architecture
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Architecture.png" width="100%">
 
-##### Periscope Protocol (text-based):
+#### Periscope Protocol (text-based):
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20%20Text-Based%20Protocol.png" width="50%">
 
 ```c
 send("Periscope: (16x16)(15,0)(north)(up)");
 ```
 
-##### Periscope Protocol (byte-based):
+#### Periscope Protocol (byte-based):
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Byte-Based%20Protocol.png" width="35%">
 
 

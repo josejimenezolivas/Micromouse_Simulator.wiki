@@ -30,4 +30,4 @@ send("Periscope: (16x16)(15,0)(north)(up)");
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Byte-Based%20Protocol.png" width="35%">
 
 
-#### Example
+#### Arduino Plug & Play

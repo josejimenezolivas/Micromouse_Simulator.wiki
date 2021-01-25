@@ -10,10 +10,3 @@ _________________________________________________________________________
     environment, we isolate the correctness of our algorithms and consequently
     decrease our time of development.  
 _________________________________________________________________________
-
-### Current Features Under Development:
-* Real-time micromouse simulation
-  - event-based streaming from GUI instance to physical micromouse.
-  - periscope insight of decisions made in physical micromouse displayed in GUI. 
-* Maze Serialization 
-  - data compression for small portable maps of the maze

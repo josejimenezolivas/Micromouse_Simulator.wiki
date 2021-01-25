@@ -1,6 +1,6 @@
 This is the future of micromouse development.
 
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/eye.jpg" width="20%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/eye.jpg" width="20%">
 
 The periscope feature allows the user to see exactly what is going on inside your micromouse. 
 _______________________________
@@ -16,18 +16,18 @@ _______________________________
     send to the micromouse and then view the response in a terminal-style serial monitor.
 
 #### Architecture
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Architecture.png" width="100%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Architecture.png" width="100%">
 
 #### Periscope Protocol:
 ##### Protocol (text-based):
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20%20Text-Based%20Protocol.png" width="50%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20%20Text-Based%20Protocol.png" width="50%">
 
 ```c
 send("Periscope: (16x16)(15,0)(north)(up)");
 ```
 
 ##### Periscope Protocol (byte-based): (inactive)
-<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Byte-Based%20Protocol.png" width="35%">
+<img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Byte-Based%20Protocol.png" width="35%">
 
 
 #### Arduino Plug & Play

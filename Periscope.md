@@ -26,7 +26,7 @@ _______________________________
 send("Periscope: (16x16)(15,0)(north)(up)");
 ```
 
-##### Periscope Protocol (byte-based):
+##### Periscope Protocol (byte-based): (inactive)
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/Periscope%20Byte-Based%20Protocol.png" width="35%">
 
 

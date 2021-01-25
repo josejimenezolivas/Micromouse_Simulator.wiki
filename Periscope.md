@@ -2,7 +2,7 @@ This is the future of micromouse development.
 
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/eye.jpg" width="20%">
 
-The periscope feature allows the user to see exactly what is going on inside your micromouse. 
+The periscope feature allows the user to see exactly what is going on inside your micromouse. Enjoy. 
 _______________________________
 
 #### Problem
@@ -28,6 +28,3 @@ send("Periscope: (16x16)(15,0)(north)(up)");
 
 ##### Periscope Protocol (byte-based): (inactive)
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Byte-Based%20Protocol.png" width="35%">
-
-
-#### Arduino Plug & Play

@@ -10,3 +10,5 @@ _________________________________________________________________________
     environment, we isolate the correctness of our algorithms and consequently
     decrease our time of development.  
 _________________________________________________________________________
+[On Random Maze Generation]()
+[On The Future of Micromouse Development]()

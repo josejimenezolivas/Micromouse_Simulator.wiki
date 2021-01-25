@@ -1,1 +1,1 @@
-Not Spoon Feeding: [Research Paper](http://ijcte.org/papers/738-T012.pdf)
+Implementation is up to you: [Research Paper](http://ijcte.org/papers/738-T012.pdf)

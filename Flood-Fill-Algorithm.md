@@ -1,1 +1,1 @@
-Implementation is up to you: [Research Paper](http://ijcte.org/papers/738-T012.pdf)
+I'll leave this gem for you to figure out: [Research Paper](http://ijcte.org/papers/738-T012.pdf)

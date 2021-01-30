@@ -17,7 +17,7 @@ _______________________________
 
 #### Architecture
     A periscope packet is sent from the micromouse to the simulator via a serial port connection i.e. Bluetooth 
-    serial port cu.HC-06-DevB. Finally, once the simulator parses the periscope packet the virtual mouse renders 
+    serial port cu.HC-06-DevB. Finally, once the simulator parses the periscope packet the virtual mouse renders
     an updated environment. Note that concurrently, a serial monitor is printing, in plain text, the data being 
     recieved from the micromouse.
     

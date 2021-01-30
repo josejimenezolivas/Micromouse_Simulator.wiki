@@ -12,6 +12,6 @@ _________________________________________________________________________
 _________________________________________________________________________
 
 ###### Recommended Posts
-On The Future of Micromouse Development - [Periscope](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Periscope)
+Future of Micromouse Development - [Periscope](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Periscope)
 
-On Creating Diverse Environments - [Maze Generation](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)
+Creating Diverse Environments - [Maze Generation](https://github.com/jimenezjose/Micromouse_Simulator/wiki/Maze-Generation)

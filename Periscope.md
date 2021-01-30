@@ -18,6 +18,7 @@ _______________________________
 #### Architecture
     A periscope packet gets sent from your micromouse to the simulator.
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Architecture.png" width="100%">
+
     The user first connects to a device port in the drop menu, i.e. Bluetooth serial port cu.HC-06-DevB. The
     simulator receives a periscope packet sent from the micromouse. Finally, once the packet is parsed the
     virtual mouse renders an updated environment. Note, that concurrently a serial monitor is printing, in

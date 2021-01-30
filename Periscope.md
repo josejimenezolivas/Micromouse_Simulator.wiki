@@ -19,9 +19,6 @@ _______________________________
     A periscope packet is sent from the micromouse to the simulator via a serial port connection i.e. Bluetooth 
     serial port cu.HC-06-DevB. Then, once the simulator parses the periscope packet the virtual mouse renders a new 
     environment.
-
-
-the simulator triggers a serial port event to signal that a complete message has been sent
     
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Architecture.png" width="100%">
 

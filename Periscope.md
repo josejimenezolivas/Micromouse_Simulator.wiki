@@ -29,7 +29,7 @@ _______________________________
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20%20Text-Based%20Protocol.png" width="50%">
 
 ```c
-send("Periscope: (16x16)(15,0)(north)(up)\n");
+send("Periscope: (16x16)(15,0)(north)(up)");
 ```
 
 ##### Periscope Protocol (byte-based): (inactive)

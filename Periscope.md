@@ -16,6 +16,13 @@ _______________________________
     send to the micromouse and then view the response in a terminal-style serial monitor.
 
 #### Architecture
+    A periscope packet is sent from the micromouse to the simulator via a serial port connection i.e. Bluetooth 
+    serial port cu.HC-06-DevB. Then, once the simulator parses the periscope packet the virtual mouse renders a new 
+    environment.
+
+
+the simulator triggers a serial port event to signal that a complete message has been sent
+    
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Architecture.png" width="100%">
 
 #### Periscope Protocol:
@@ -23,8 +30,11 @@ _______________________________
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20%20Text-Based%20Protocol.png" width="50%">
 
 ```c
-send("Periscope: (16x16)(15,0)(north)(up)");
+send("Periscope: (16x16)(15,0)(north)(up)\n");
 ```
 
 ##### Periscope Protocol (byte-based): (inactive)
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Byte-Based%20Protocol.png" width="35%">
+
+##### Serial Monitor Architecture
+    This is how your real-time data gets outputted to a terminal style serial monitor.

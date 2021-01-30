@@ -18,8 +18,8 @@ _______________________________
 #### Architecture
     A periscope packet is sent from the micromouse to the simulator via a serial port connection i.e. Bluetooth 
     serial port cu.HC-06-DevB. Then, once the simulator parses the periscope packet the virtual mouse renders 
-    an updated environment. 
-    The serial communication line is exposed in a serial monitor as plain text in the terminal window.
+    an updated environment. Concurrently, a serial monitor prints in plain text the data being recieved from 
+    the micromouse.
     
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Architecture.png" width="100%">
 

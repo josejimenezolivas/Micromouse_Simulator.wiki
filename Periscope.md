@@ -41,6 +41,6 @@ send("Periscope: (16x16)(15,0)(north)(up)");
 
     The simulator receives the micromouse data and then streams it to an output file i.e. "/tmp/session.log".
     Note that as soon as the user successfully connects to their device port - on the drop menu, a terminal 
-    window is created to automatically run the "periscopeSerialMonitor.sh" script. This script then waits for
-    a new line of data to be written at the end of the log file. 
+    window is created to automatically run the "periscopeSerialMonitor.sh" script. This script waits for
+    a new line of data to be written at the end of the log file then outputs it to the terminal console. 
     

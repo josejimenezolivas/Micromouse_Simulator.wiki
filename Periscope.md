@@ -39,10 +39,5 @@ send("Periscope: (16x16)(15,0)(north)(up)");
     This is how your micromouse data gets outputted to a terminal style serial monitor.
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Serial%20Monitor%20Architecture.png" width="100%">
 
-    The simulator receives the micromouse data and passes the data to file output stream
-    pointing to a log file, i.e. /tmp/session.log.
-
-    Once the user 
-
-successfully connects to a device port given by the drop menu i.e. cu.HC-06-DevB, the 
-    simulator spawns a terminal window executing the script `periscopeSerialMonitor.sh`.
+    The simulator receives the micromouse data and then streams it to an output file 
+    i.e. /tmp/session.log.

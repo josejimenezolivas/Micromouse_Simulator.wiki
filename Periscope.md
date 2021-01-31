@@ -44,5 +44,3 @@ send("Periscope: (16x16)(15,0)(north)(up)");
     window is created to automatically run the "periscopeSerialMonitor.sh" script. This script then waits for
     a new line of data to be written at the end of the log file. 
     
-
-a new app line 

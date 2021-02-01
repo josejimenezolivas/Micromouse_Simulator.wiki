@@ -35,7 +35,7 @@ send("Periscope: (16x16)(15,0)(north)(up)");
 ##### Periscope Protocol (byte-based): (inactive)
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20Byte-Based%20Protocol.png" width="35%">
 
-##### Serial Monitor Architecture
+#### Serial Monitor Architecture
     This is how your micromouse data gets outputted to a terminal style serial monitor.
 <img src="https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/wiki/Periscope/Periscope%20-%20Serial%20Monitor%20Architecture.png" width="100%">
 

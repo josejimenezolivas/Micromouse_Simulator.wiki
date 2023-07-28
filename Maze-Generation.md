@@ -8,7 +8,7 @@ _______________________________
 #### Definition
 To define our maze, let any arbitrary pair of cells have a path to each other. For now, let us define that the arbitrary pair of cells only have one unique path to each other.
 
-The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path. Also, note by our definition the graph has no cycles because an "_arbitrary pair of cells only have one unique path to each other_".
+The [maze can be represented by a graph](https://github.com/jimenezjose/Micromouse_Simulator/blob/assets/images/readme/maze-graph.png) where each node is a cell in the maze and an undirected edge between adjacent nodes represent an open path. Also, note by our definition the graph has no cycles because an "_arbitrary pair of cells only have one unique path to each other_".
 
 #### Algorithm Approach
 By the maze definition, every cell in the maze can be visited by running a depth-first search ([DFS](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/tutorial/)) on any starting cell. In other words, you can start at any cell in the maze and be guaranteed that you can walk to every other cell in the maze without having to jump over walls. In graph theory, this is a [tree](https://www.javatpoint.com/graph-theory-tree-and-forest).
